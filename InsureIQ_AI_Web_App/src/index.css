@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+}
+
+/* Scrollbar polish */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+*:hover {
+  scrollbar-color: #CBD5E1 transparent;
+}
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 3px;
+}
+*:hover::-webkit-scrollbar-thumb { background: #CBD5E1; }
+
+/* Thinking animation */
+@keyframes thinking-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-6px); opacity: 1; }
+}
+.thinking-dot:nth-child(1) { animation: thinking-bounce 1.4s ease-in-out infinite 0s; }
+.thinking-dot:nth-child(2) { animation: thinking-bounce 1.4s ease-in-out infinite 0.2s; }
+.thinking-dot:nth-child(3) { animation: thinking-bounce 1.4s ease-in-out infinite 0.4s; }
+
+/* Confidence bar fill */
+@keyframes fill-bar {
+  from { width: 0%; }
+}
+.confidence-fill { animation: fill-bar 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+
+/* Decision card entrance */
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.decision-card-enter { animation: card-in 0.35s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+
+/* Message entrance */
+@keyframes msg-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.msg-enter { animation: msg-in 0.25s ease-out forwards; }
+
+/* Clause highlight pulse */
+@keyframes highlight-pulse {
+  0% { background-color: #fef08a; }
+  50% { background-color: #fde047; }
+  100% { background-color: #fef9c3; }
+}
+.clause-highlight { animation: highlight-pulse 1.2s ease-in-out; }
+
+/* Upload drag active */
+.drop-active {
+  border-color: #3b82f6 !important;
+  background-color: #eff6ff !important;
+}
+
+/* Processing step */
+@keyframes step-in {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.step-enter { animation: step-in 0.3s ease-out forwards; }

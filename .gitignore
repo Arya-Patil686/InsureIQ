@@ -1,0 +1,15 @@
+# Backend
+insureiq-backend/venv/
+insureiq-backend/.env
+insureiq-backend/__pycache__/
+insureiq-backend/**/__pycache__/
+insureiq-backend/chroma_store/
+insureiq-backend/rag/embeddings/chroma_store/
+*.pyc
+
+# Frontend
+InsureIQ_AI_Web_App/node_modules/
+InsureIQ_AI_Web_App/dist/
+
+# OS junk
+.DS_Store
